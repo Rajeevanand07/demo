@@ -7,3 +7,7 @@ function add(){
 function multi(){
   console.log(3*3)
 }
+
+function sub(){
+  console.log(1-3)
+}
